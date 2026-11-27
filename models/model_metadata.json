@@ -1,0 +1,183 @@
+{
+  "model_name": "AutoML: TPOT best pipeline",
+  "final_estimator": "LGBMClassifier",
+  "selection_rule": "highest 5-fold cross-validated ROC-AUC on the training data",
+  "test_metrics": {
+    "roc_auc": 0.9263,
+    "accuracy": 0.8729,
+    "precision": 0.7835,
+    "recall": 0.6381,
+    "f1": 0.7034,
+    "pr_auc": 0.824
+  },
+  "test_set_size": 16281,
+  "top_features": [
+    {
+      "feature": "marital_status",
+      "importance": 0.0921
+    },
+    {
+      "feature": "capital_gain",
+      "importance": 0.0561
+    },
+    {
+      "feature": "age",
+      "importance": 0.0462
+    },
+    {
+      "feature": "education",
+      "importance": 0.0297
+    },
+    {
+      "feature": "capital_loss",
+      "importance": 0.0134
+    }
+  ],
+  "inputs": {
+    "numeric": {
+      "age": {
+        "min": 17,
+        "max": 90,
+        "median": 37.0
+      },
+      "capital_gain": {
+        "min": 0,
+        "max": 99999,
+        "median": 0.0
+      },
+      "capital_loss": {
+        "min": 0,
+        "max": 4356,
+        "median": 0.0
+      },
+      "hours_per_week": {
+        "min": 1,
+        "max": 99,
+        "median": 40.0
+      }
+    },
+    "categorical": {
+      "workclass": [
+        "Federal-gov",
+        "Local-gov",
+        "Never-worked",
+        "Private",
+        "Self-emp-inc",
+        "Self-emp-not-inc",
+        "State-gov",
+        "Without-pay"
+      ],
+      "education": [
+        "10th",
+        "11th",
+        "12th",
+        "1st-4th",
+        "5th-6th",
+        "7th-8th",
+        "9th",
+        "Assoc-acdm",
+        "Assoc-voc",
+        "Bachelors",
+        "Doctorate",
+        "HS-grad",
+        "Masters",
+        "Preschool",
+        "Prof-school",
+        "Some-college"
+      ],
+      "marital_status": [
+        "Divorced",
+        "Married-AF-spouse",
+        "Married-civ-spouse",
+        "Married-spouse-absent",
+        "Never-married",
+        "Separated",
+        "Widowed"
+      ],
+      "occupation": [
+        "Adm-clerical",
+        "Armed-Forces",
+        "Craft-repair",
+        "Exec-managerial",
+        "Farming-fishing",
+        "Handlers-cleaners",
+        "Machine-op-inspct",
+        "Other-service",
+        "Priv-house-serv",
+        "Prof-specialty",
+        "Protective-serv",
+        "Sales",
+        "Tech-support",
+        "Transport-moving"
+      ],
+      "relationship": [
+        "Husband",
+        "Not-in-family",
+        "Other-relative",
+        "Own-child",
+        "Unmarried",
+        "Wife"
+      ],
+      "race": [
+        "Amer-Indian-Eskimo",
+        "Asian-Pac-Islander",
+        "Black",
+        "Other",
+        "White"
+      ],
+      "sex": [
+        "Female",
+        "Male"
+      ],
+      "native_country": [
+        "Cambodia",
+        "Canada",
+        "China",
+        "Columbia",
+        "Cuba",
+        "Dominican-Republic",
+        "Ecuador",
+        "El-Salvador",
+        "England",
+        "France",
+        "Germany",
+        "Greece",
+        "Guatemala",
+        "Haiti",
+        "Holand-Netherlands",
+        "Honduras",
+        "Hong",
+        "Hungary",
+        "India",
+        "Iran",
+        "Ireland",
+        "Italy",
+        "Jamaica",
+        "Japan",
+        "Laos",
+        "Mexico",
+        "Nicaragua",
+        "Outlying-US(Guam-USVI-etc)",
+        "Peru",
+        "Philippines",
+        "Poland",
+        "Portugal",
+        "Puerto-Rico",
+        "Scotland",
+        "South",
+        "Taiwan",
+        "Thailand",
+        "Trinadad&Tobago",
+        "United-States",
+        "Vietnam",
+        "Yugoslavia"
+      ]
+    }
+  },
+  "decision_threshold": 0.5,
+  "versions": {
+    "python_sklearn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  }
+}
